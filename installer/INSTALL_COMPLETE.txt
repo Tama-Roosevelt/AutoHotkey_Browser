@@ -1,0 +1,12 @@
+INSTALASI AUTOHOTKEY-BROWSER SELESAI
+
+AutoHotkey-Browser sudah siap digunakan dan akan tampil sebagai ikon di system tray.
+
+Fitur yang terpasang:
+- Pengalihan Alt+Tab menjadi Ctrl+Tab ketika browser aktif.
+- Pengaturan browser melalui menu klik kanan ikon tray.
+- Opsi menjalankan aplikasi otomatis saat masuk ke Windows.
+- Source code di folder instalasi, subfolder Source.
+- Uninstaller di Control Panel > Programs and Features dan Settings > Apps.
+
+Untuk menghapus aplikasi, pilih AutoHotkey-Browser dari daftar aplikasi Windows lalu klik Uninstall.

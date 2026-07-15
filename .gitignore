@@ -1,0 +1,19 @@
+# System-specific / Build artifacts
+[Bb]in/
+[Oo]bj/
+[Oo]utput/
+[Aa]rtifacts/
+[Dd]ist/
+
+# IDE / User files
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# OS-generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini

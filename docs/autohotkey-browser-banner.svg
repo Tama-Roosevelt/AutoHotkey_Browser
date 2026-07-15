@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">AutoHotkey-Browser</title>
+  <desc id="desc">Alt+Tab untuk berpindah tab browser di Windows</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="0.55" stop-color="#15243d"/>
+      <stop offset="1" stop-color="#102c3b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff9a3d"/>
+      <stop offset="1" stop-color="#ff5c00"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000" flood-opacity="0.35"/>
+    </filter>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#fff" stroke-opacity="0.035"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="360" rx="28" fill="url(#background)"/>
+  <rect width="1200" height="360" rx="28" fill="url(#grid)"/>
+  <circle cx="1100" cy="35" r="180" fill="#28b7c7" opacity="0.08"/>
+  <circle cx="82" cy="330" r="150" fill="#ff6b00" opacity="0.08"/>
+
+  <g transform="translate(92 72)" filter="url(#shadow)">
+    <rect x="0" y="36" width="238" height="156" rx="22" fill="#273a57" stroke="#6f87a8" stroke-width="3"/>
+    <rect x="42" y="0" width="238" height="174" rx="22" fill="url(#accent)" stroke="#fff" stroke-opacity="0.9" stroke-width="4"/>
+    <rect x="64" y="27" width="112" height="14" rx="7" fill="#fff" opacity="0.9"/>
+    <rect x="64" y="58" width="174" height="10" rx="5" fill="#fff" opacity="0.38"/>
+    <rect x="64" y="82" width="146" height="10" rx="5" fill="#fff" opacity="0.28"/>
+    <rect x="64" y="106" width="162" height="10" rx="5" fill="#fff" opacity="0.2"/>
+    <path d="M182 142h44m0 0-14-14m14 14-14 14" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#fff">
+    <text x="450" y="132" font-size="57" font-weight="700" letter-spacing="-2">AutoHotkey<tspan fill="#ff7620">-Browser</tspan></text>
+    <text x="452" y="190" font-size="26" fill="#bfd0e6">Alt+Tab untuk tab. Alt+Tab normal di tempat lain.</text>
+    <g transform="translate(452 228)">
+      <rect width="104" height="48" rx="12" fill="#fff" fill-opacity="0.1" stroke="#fff" stroke-opacity="0.18"/>
+      <text x="52" y="32" text-anchor="middle" font-size="20" font-weight="600">ALT</text>
+      <text x="122" y="32" font-size="25" fill="#8ca4c2">+</text>
+      <rect x="150" width="104" height="48" rx="12" fill="#ff6b00"/>
+      <text x="202" y="32" text-anchor="middle" font-size="20" font-weight="600">TAB</text>
+      <text x="280" y="32" font-size="20" fill="#8ca4c2">→ berpindah tab browser</text>
+    </g>
+  </g>
+
+  <text x="1110" y="322" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#6f87a8">OPEN SOURCE · WINDOWS</text>
+</svg>
