@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">AutoHotkey-Browser — Portable Zero-Install Rust Utility for Windows</title>
+  <desc id="desc">Sequential Alt+Tab browser tabs and transparent Alt+` MRU app switcher in pure Rust with bilingual ID | EN Liquid Glass UI.</desc>
+  <defs>
+    <linearGradient id="bgGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#171e2c"/>
+      <stop offset="55%" stop-color="#111622"/>
+      <stop offset="100%" stop-color="#0d111b"/>
+    </linearGradient>
+    <radialGradient id="amberWash" cx="0.16" cy="0.18" r="0.52">
+      <stop offset="0%" stop-color="#ff6b1a" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#ff6b1a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="slateWash" cx="0.88" cy="0.82" r="0.48">
+      <stop offset="0%" stop-color="#4e79b8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#4e79b8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rimHighlight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.45"/>
+      <stop offset="38%" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="72%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.32"/>
+    </linearGradient>
+    <linearGradient id="tabAccent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff8630"/>
+      <stop offset="100%" stop-color="#ea540c"/>
+    </linearGradient>
+    <linearGradient id="pillBack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#89a7d6" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#5d78a6" stop-opacity="0.72"/>
+    </linearGradient>
+    <clipPath id="frameClip">
+      <rect width="1200" height="360" rx="26"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frameClip)">
+    <rect width="1200" height="360" fill="url(#bgGlass)"/>
+    <rect width="1200" height="360" fill="url(#amberWash)"/>
+    <rect width="1200" height="360" fill="url(#slateWash)"/>
+
+    <!-- Inner subtle top sheen -->
+    <rect x="24" y="12" width="1152" height="4" rx="2" fill="#ffffff" fill-opacity="0.06"/>
+    <rect x="0.75" y="0.75" width="1198.5" height="358.5" rx="25.25" fill="none" stroke="url(#rimHighlight)" stroke-width="1.5"/>
+
+    <!-- Minimalist overlapping tab mark matching app.ico & system tray icon -->
+    <g transform="translate(88 74)">
+      <rect x="0" y="54" width="184" height="164" rx="34" fill="url(#pillBack)" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.5"/>
+      <rect x="52" y="0" width="204" height="218" rx="40" fill="#101520"/>
+      <rect x="66" y="14" width="176" height="190" rx="32" fill="url(#tabAccent)" stroke="#ffe8d4" stroke-opacity="0.55" stroke-width="1.5"/>
+      <rect x="106" y="56" width="96" height="22" rx="11" fill="#fafcff" fill-opacity="0.96"/>
+      <rect x="106" y="102" width="96" height="10" rx="5" fill="#ffffff" fill-opacity="0.34"/>
+      <rect x="106" y="126" width="70" height="10" rx="5" fill="#ffffff" fill-opacity="0.24"/>
+    </g>
+
+    <!-- Primary typography (Times New Roman brand heading + legible sans labels) -->
+    <g font-family="Segoe UI, system-ui, sans-serif">
+      <!-- Bilingual ID | EN capsule top right -->
+      <g transform="translate(1038 36)">
+        <rect width="102" height="32" rx="16" fill="#ffffff" fill-opacity="0.09" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/>
+        <rect x="53" y="3" width="46" height="26" rx="13" fill="url(#tabAccent)"/>
+        <text x="26" y="21" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="13" font-weight="700" fill="#cbd5e1">ID</text>
+        <text x="76" y="21" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="13" font-weight="700" fill="#ffffff">EN</text>
+      </g>
+
+      <text x="412" y="110" font-family="'Times New Roman', Georgia, serif" font-size="54" font-weight="700" letter-spacing="-0.5" fill="#f6f9fc">AutoHotkey<tspan fill="#ff7426">-Browser</tspan></text>
+      <text x="414" y="150" font-family="'Times New Roman', Georgia, serif" font-size="22" fill="#b4c2d4">Sequential browser tabs &amp; transparent Liquid Glass app switching for Windows.</text>
+
+      <!-- Shortcut row 1: Alt + Tab -->
+      <g transform="translate(414 184)">
+        <rect width="74" height="40" rx="10" fill="#ffffff" fill-opacity="0.09" stroke="#ffffff" stroke-opacity="0.25" stroke-width="1.2"/>
+        <text x="37" y="26" text-anchor="middle" font-size="15" font-weight="600" fill="#eef3f8">ALT</text>
+        <text x="90" y="26" font-size="19" fill="#7d8da3">+</text>
+        <rect x="112" width="76" height="40" rx="10" fill="url(#tabAccent)" stroke="#ffe4ce" stroke-opacity="0.45" stroke-width="1"/>
+        <text x="150" y="26" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">TAB</text>
+        <text x="208" y="26" font-family="'Times New Roman', Georgia, serif" font-size="19" fill="#dbe4ef">Sequential browser tabs (1 · 2 · 3 · 4)</text>
+      </g>
+
+      <!-- Shortcut row 2: Alt + ` -->
+      <g transform="translate(414 238)">
+        <rect width="74" height="40" rx="10" fill="#ffffff" fill-opacity="0.09" stroke="#ffffff" stroke-opacity="0.25" stroke-width="1.2"/>
+        <text x="37" y="26" text-anchor="middle" font-size="15" font-weight="600" fill="#eef3f8">ALT</text>
+        <text x="90" y="26" font-size="19" fill="#7d8da3">+</text>
+        <rect x="112" width="76" height="40" rx="10" fill="#ffffff" fill-opacity="0.08" stroke="#ff7426" stroke-opacity="0.85" stroke-width="1.5"/>
+        <text x="150" y="26" text-anchor="middle" font-size="16" font-weight="700" fill="#ff9452">` / ~</text>
+        <text x="208" y="26" font-family="'Times New Roman', Georgia, serif" font-size="19" fill="#dbe4ef">Transparent MRU app switcher with real icons</text>
+      </g>
+
+      <!-- Minimal metadata footer -->
+      <text x="1140" y="324" text-anchor="end" font-size="14" font-weight="600" letter-spacing="1.2" fill="#8998ad">RUST · ZERO-INSTALL · 4.4 MB · ID | EN · MIT</text>
+    </g>
+  </g>
+</svg>

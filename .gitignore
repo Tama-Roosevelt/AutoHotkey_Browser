@@ -1,0 +1,23 @@
+# Rust & build artifacts
+/target/
+/dist/
+/artifacts/
+[Bb]in/
+[Oo]bj/
+[Oo]utput/
+
+# Portable runtime configuration
+autohotkey-browser.conf
+
+# IDE / User files
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# OS-generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
